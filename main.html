@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header><h1>Calculator</h1></header>
+        <main>
+            <form id="calculate">
+                <label for="num1">Input first number:</label>
+                <input type="text" id="num1" name="num1">
+                
+                <label for="num2">Input second number:</label>
+                <input type="text" id="num2" name="num2">
+
+                <label for="num3">Input third number:</label>
+                <input type="text" id="num3" name="num3">
+
+                <label for="num4">Input fourth number:</label>
+                <input type="text" id="num4" name="num4">
+
+                <label for="total" class="lblTotal">Total:</label>
+                <input type="text" id="total" name="total">
+            
+                <div class="button">
+                    <input type="button" value="ADD" onclick="calc()">
+                    <input type="button" id="fclear" value="CLEAR" disabled onclick="clearr()">
+                </div>
+            </form>
+        </main>
+    </div>
+
+    <script type="text/javascript" src="script.js"></script>
+</body>
+
+</html>

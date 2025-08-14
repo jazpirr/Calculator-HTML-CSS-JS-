@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+*{
+	font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+.container{
+	margin: 0;
+	width: 80%;
+    max-width: 600px; 
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    box-shadow: 1px 2px 400px 150px rgba(127, 132, 142, 0.77);
+    -webkit-box-shadow: 1px 2px 400px 150px rgba(125, 130, 139, 0.77);
+    -moz-box-shadow: 1px 2px 400px 150px rgba(129, 132, 138, 0.77);
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-bottom: 50px;
+    
+}
+.container h1{
+	letter-spacing: 2px;
+	font-variant: small-caps;
+}
+header{
+	display: flex;	
+	flex-direction: column;
+	align-items: center;
+}
+form{
+	display: flex;	
+	flex-direction: column;
+	align-items: center;
+}
+form label{
+    font-size: large;
+}
+
+.lblTotal{
+    padding-top: 40px;
+    color: red;
+}
+input[type="text"]{
+	border-radius: 10px;
+	width: 50%;
+	padding: 5px;
+	margin-bottom: 20px;
+}
+input[type="button"]{
+	padding: 10px 50px;
+	border-radius: 10px;
+}
+
+
